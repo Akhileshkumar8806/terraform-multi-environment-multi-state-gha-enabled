@@ -9,10 +9,10 @@ terraform {
   }
 
   backend "s3" {
-    bucket         = "vivek-234121221-rrn"
-    key            = "envs/prod/terraform.tfstate"
-    region         = "us-east-1"
+    bucket         = "akhilesh-123987-bkt"
+    key            = "envs/gha-prod/terraform.tfstate"
+    region         = "us-west-1"
     encrypt        = true
-    dynamodb_table = "tfstate-lock"
+    dynamodb_table = "tfstate-lock-akhilesh"
   }
 }
